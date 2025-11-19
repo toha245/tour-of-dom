@@ -39,4 +39,4 @@ booksSection.innerHTML = `
     <li>Biology</li>
 </ul>
 `
-mainContainer.appendChild(booksSection)
+mainContainer.appendChild(booksSection);
